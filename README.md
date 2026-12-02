@@ -26,28 +26,28 @@ Credits
 
 - Programmers:
 
-Charlie Marshall
+  Charlie Marshall
 
-Ben Findlay
+  Ben Findlay
 
-Jack Grier
+  Jack Grier
 
-Josh Innes
+  Josh Innes
 
 - Artists:
 
-Rebecca Cameron
+  Rebecca Cameron
 
-Agnes Gebauer
+  Agnes Gebauer
 
-Cailin M. Smith
+  Cailin M. Smith
 
-James Reynolds
+  James Reynolds
 
 - Designers:
 
-Jordan Davidson
+  Jordan Davidson
 
-Jack Lawrence
+  Jack Lawrence
 
-Kyle McNaughton
+  Kyle McNaughton
